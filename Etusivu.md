@@ -20,4 +20,4 @@
 
 -	tutustuu ja osallistuu monimateriaalisen käsityön opetuksen tutkimus- ja kehittämishankkeisi
 
- ![Design_b](https://farm4.staticflickr.com/3934/14996856794_78d0db166d_m.jpg)  ![Design_a](https://farm6.staticflickr.com/5608/15431123169_07fca93dff_m.jpg) 
+ ![Design_e](https://farm4.staticflickr.com/3933/15432219590_63e9ffd247_m.jpg) ![Design_b](https://farm4.staticflickr.com/3934/14996856794_78d0db166d_m.jpg) 
