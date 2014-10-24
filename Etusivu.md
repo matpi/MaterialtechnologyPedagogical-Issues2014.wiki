@@ -1,3 +1,5 @@
+![Init_design](http://farm4.staticflickr.com/3935/15431317169_0a2990b40c_b.jpg)
+
 **Tervetuloa opiskelemaan kehittyvän materiaaliteknologian pedagogisia sovelluksia -kurssille. Kurssi käsittelee seuraavia osa-alueita:**
 
 -	uudet materiaalit ja teknologiat rakennetussa ympäristössä
