@@ -1,4 +1,4 @@
-Tervetuloa opiskelemaan kehittyvän materiaaliteknologian pedagogisia sovelluksia -kurssille. Kurssi käsittelee seuraavia osa-alueita:
+**Tervetuloa opiskelemaan kehittyvän materiaaliteknologian pedagogisia sovelluksia -kurssille. Kurssi käsittelee seuraavia osa-alueita:**
 
 -	uudet materiaalit ja teknologiat rakennetussa ympäristössä
 
@@ -10,7 +10,7 @@ Tervetuloa opiskelemaan kehittyvän materiaaliteknologian pedagogisia sovelluksi
 
 -	osaamisen kehittäminen kollaboratiivisesti
 
-Tavoitteena on, että opiskelija
+**Tavoitteena on, että opiskelija**
 
 -	tunnistaa uusia materiaaleja ja tuottamisteknologioita sekä perinteisten materiaalien ja teknologioiden uusiutuvaa käyttöä rakennetussa ympäristössä
 
