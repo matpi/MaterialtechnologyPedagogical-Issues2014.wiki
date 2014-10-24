@@ -20,6 +20,6 @@
 
 -	osaa etsiä, kokeilla ja analysoida perinteisestä poikkeavia materiaaliteknologisia sovellusmahdollisuuksia monimateriaalisen käsityön opettamisen kontekstiin
 
--	tutustuu ja osallistuu monimateriaalisen käsityön opetuksen tutkimus- ja kehittämishankkeisi
+-	tutustuu ja osallistuu monimateriaalisen käsityön opetuksen tutkimus- ja kehittämishankkeisiin
 
  ![Design_b](https://farm4.staticflickr.com/3934/14996856794_78d0db166d_m.jpg) ![Design_f](https://farm6.staticflickr.com/5607/15431831717_2d89ef5440_m.jpg)
