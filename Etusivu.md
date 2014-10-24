@@ -21,4 +21,4 @@
 -	tutustuu ja osallistuu monimateriaalisen käsityön opetuksen tutkimus- ja kehittämishankkeisiin
 
 
-
+![Designb](http://farm4.staticflickr.com/3934/14996856794_78d0db166d_b.jpg)
