@@ -6,3 +6,5 @@ _Materiaalitekniikan ja -tieteen tutkimus keskittyy konstruktiivisten, funktiona
 
 Tieteen ja tutkimuksen keinoin on mahdollista kehittää myös luonnonmateriaalien käyttöä ja edesauttaa kestävää kehitystä. Tästä ovat esimerkkinä erilaiset hankkeet, esimerkiksi  http://www.vihreapolku.info/ tai http://www.pronatmat.eu/index.php?option=com_content&view=category&layout=blog&id=368&Itemid=131&lang=fi
 
+Miten sinä voit lisätä tietoisuuttasi kestävästä kehityksestä: kokeilepa tätä: http://sitoumus2050.fi/retki/
+
