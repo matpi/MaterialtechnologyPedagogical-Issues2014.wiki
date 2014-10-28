@@ -2,7 +2,7 @@ _Kolmiulotteinen tulostus tai 3D-tulostus on virtuaalisen mallin tuotteistamista
 
 ![nn n](http://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Hyperboloid_Print.ogv/250px--Hyperboloid_Print.ogv.jpg)
 
-[Hyperboloidin tulostus sulasta muovista. Nopeutettu video.](http://upload.wikimedia.org/wikipedia/commons/5/5d/Hyperboloid_Print.ogv)
+3D-tulostuksessa kaksiulotteisia materiaalikerroksia tulostetaan toinen toistensa päälle tarpeellinen määrä, kunnes kappaleen kolmiulotteinen muoto saavutetaan: http://www.aipworks.fi/3dtulostimen_toiminta
 
 
 
