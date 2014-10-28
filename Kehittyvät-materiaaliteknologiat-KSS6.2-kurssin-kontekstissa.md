@@ -1,1 +1,3 @@
 Kehittyvän materiaaliteknologian pedagogisia sovelluksia -kurssilla annettavan suunnittelutehtävän haasteita on tarkoitus lähestyä aluksi tiedonhaun, ideoinnin ja ongelmanratkaisun keinoin. Tämän jälkeen erilaiset materiaaliteknologiat voivat toimia välineinä, joita hyväksi käyttämällä voidaan ratkaista reaalimaailman ongelmia ja tuotekehitysprojekteja. Opiskelijat pääsevät perehtymään 3D-tulostukseen ja erilaisten materiaalien lasertyöstöön sekä laitteiden käytön edellyttämiin ohjelmistoihin. Laitteiden käyttö omissa projekteissa edellyttää perehtymistä johonkin 3D-suunnitteluohjelmaan (esimerkiksi SketchUp) sekä vektorigrafiikkaan perustuvaan suunnitteluohjelmaan (esimerkiksi Corel). 
+
+![SketchUp](http://farm8.staticflickr.com/7541/15653322262_59e0a666ca_b.jpg)
