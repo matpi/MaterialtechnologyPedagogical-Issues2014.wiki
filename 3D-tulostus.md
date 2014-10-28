@@ -4,7 +4,7 @@ _Kolmiulotteinen tulostus tai 3D-tulostus on virtuaalisen mallin tuotteistamista
 
 [Hyperboloidin tulostus sulasta muovista. Nopeutettu video.](http://upload.wikimedia.org/wikipedia/commons/5/5d/Hyperboloid_Print.ogv)
 
-![nmnmnmn](http://upload.wikimedia.org/wikipedia/commons/5/5d/Hyperboloid_Print.ogv)
+[nbnbnbnb](http://upload.wikimedia.org/wikipedia/commons/5/5d/Hyperboloid_Print.ogv)
 
 
 
