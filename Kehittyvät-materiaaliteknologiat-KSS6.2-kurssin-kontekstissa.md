@@ -3,3 +3,5 @@ Kehittyvän materiaaliteknologian pedagogisia sovelluksia -kurssilla annettavan 
 ![SketchUp](http://farm8.staticflickr.com/7541/15653322262_59e0a666ca_b.jpg)
 
 sekä vektorigrafiikkaan perustuvaan suunnitteluohjelmaan (esimerkiksi Corel). 
+
+![Corel](http://farm8.staticflickr.com/7497/15032408353_7c0629c7c1_b.jpg)
