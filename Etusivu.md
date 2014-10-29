@@ -32,7 +32,7 @@ Jakaa — kopioida ja jatkolevittää materiaalia missä tahansa välineessä ja
 
 Muuntaa — remiksata, muuntaa ja jalostaa materiaalia 
 
-Käyttöluvan antaja ei voi vetää näitä vapauksia pois niin kauan kun seuraat käyttöluvan ehtoja.
+**Käyttöluvan antaja ei voi vetää näitä vapauksia pois niin kauan kun seuraat käyttöluvan ehtoja:**
 
 **Nimeä** — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.  
 
