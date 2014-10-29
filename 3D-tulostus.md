@@ -6,7 +6,7 @@ _Kolmiulotteinen tulostus tai 3D-tulostus on virtuaalisen mallin tuotteistamista
 
 3D-tulostuksessa kaksiulotteisia materiaalikerroksia tulostetaan toinen toistensa päälle tarpeellinen määrä, kunnes kappaleen kolmiulotteinen muoto saavutetaan: http://www.aipworks.fi/3dtulostimen_toiminta
 
-Samas: http://www.samas.fi/
+
 
 
 
