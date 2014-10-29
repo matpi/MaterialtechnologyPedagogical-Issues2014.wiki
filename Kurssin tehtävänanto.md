@@ -2,5 +2,5 @@ KSS6.2/2014-2015 -kurssin harjoitustehtävänä opiskelijat suunnittelevat ja to
 
 ![TACTIC](http://www.tactic.net/img/nostot/fin/Turtles.jpg)
 
-[Kuva: http://www.tactic.net/fp.php?lang=FIN](http://www.tactic.net/fp.php?lang=FIN)
+Kuva: http://www.tactic.net/site/openfp.php?lang=FIN
 
