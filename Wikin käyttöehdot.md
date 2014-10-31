@@ -4,9 +4,9 @@ http://creativecommons.org/licenses/by-nc-sa/3.0/deed.fi
 
 **Voit vapaasti:**
 
-Jakaa — kopioida ja jatkolevittää materiaalia missä tahansa välineessä ja muodossa 
+**Jakaa** — kopioida ja jatkolevittää materiaalia missä tahansa välineessä ja muodossa 
 
-Muuntaa — remiksata, muuntaa ja jalostaa materiaalia 
+**Muuntaa** — remiksata, muuntaa ja jalostaa materiaalia 
 
 Käyttöluvan antaja ei voi vetää näitä vapauksia pois niin kauan kun seuraat käyttöluvan ehtoja:
 
