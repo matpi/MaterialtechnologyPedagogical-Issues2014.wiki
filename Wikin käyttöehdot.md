@@ -14,9 +14,10 @@ Muuntaa — remiksata, muuntaa ja jalostaa materiaalia
 
 **JaaSamoin** — Jos remiksaat, muunnat tai jalostat materiaalia, sinun on levitettävä muutoksesi samalla käyttöluvalla kuin alkuperäinenkin.  
 
-Ei muita rajoituksia — Et voi lisätä lakiehtoja tai teknisiä estoja, jotka estäisivät muita tekemästä mitään, minkä käyttölupa sallii. 
+Ei muita rajoituksia — Et voi lisätä lakiehtoja tai teknisiä estoja, jotka estäisivät muita tekemästä mitään, minkä käyttölupa sallii. **Huom! Jotkut wikin kuvista on lisensoitu Free for commercial use / No attribution required käyttöehdolla. Voit tarkistaa asian kuvan alla olevasta linkistä.**
 
 http://creativecommons.org/licenses/by-nc-sa/3.0/deed.fi
 
-Contents of this wiki, such as texts and photos, are released as Creative Commons Attribution - ShareAlike - 3.0. This means you can use them on your own derived works, in part or completely, as long as you also adopt the same licence.
+The main contents of this wiki, such as texts and photos, are released as Creative Commons Attribution - ShareAlike - 3.0. This means you can use them on your own derived works, in part or completely, as long as you also adopt the same licence.** OBS! Some of the pictures are released as more open Creative Commons Attribution, so you can check the adress printed below the pictures.**
+
 
