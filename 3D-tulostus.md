@@ -6,6 +6,10 @@ _Kolmiulotteinen tulostus tai 3D-tulostus on virtuaalisen mallin tuotteistamista
 
 3D-tulostuksessa kaksiulotteisia materiaalikerroksia tulostetaan toinen toistensa päälle tarpeellinen määrä, kunnes kappaleen kolmiulotteinen muoto saavutetaan: http://www.aipworks.fi/3dtulostimen_toiminta
 
+3D tulostuksessa tulostustarkkuutta voidaan usein säätää. Tulostuksen tarkkuus on sidoksissa tulostusnopeuteen. Nämä ominaisuudet ovat laite- ja valmistajakohtaisia. Tuotekehittelyssä ensimmäisen vaiheen prototyypit voidaan valmistaa pienemmällä tulostustarkkuudella ja suuremmalla tulostusnopeudella. Lopulliset kappaleet tai prototyypit tulostetaan suuremmalla tarkkuudella.
+
+![proto](http://pixabay.com/static/uploads/photo/2014/08/14/18/59/the-mechanism-of-418198_640.jpg)
+
 
 
 
