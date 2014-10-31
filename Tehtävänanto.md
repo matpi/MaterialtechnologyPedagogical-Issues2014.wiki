@@ -1,4 +1,4 @@
-### KSS6_2_2014-2015 -kurssin harjoitustehtävä: opiskelijat suunnittelevat ja toteuttavat pedagogisen lautapelin. 
+### Kurssin harjoitustehtävä: opiskelijat suunnittelevat ja toteuttavat pedagogisen lautapelin. 
 
 Harjoitustyö toteutetaan 2-4 hengen ryhmissä. Pelin teema suunnitellaan ja ideoidaan ryhmissä. Pelin tavoitteena on edistää johonkin substanssialueeseen liittyvää oppimista pelillisyyden ja leikillisyyden kautta. Teemoja voivat olla esimerkiksi työturvallisuus käsityössä, paikalliskulttuuri, paikallistuntemus jne... Pelin toteutuksessa käytetään hyväksi erilaisia materiaaliteknologian sovelluksia, työvälineitä ja laitteita. Pelin toteutuksessa käytettävät materiaalit voivat olla hyvinkin moninaisia ja perinteisiä rajoja rikkovia. Tehtävänanto mahdollistaa myös reaalimaailman, 3D-maailman ja virtuaalisen maailman vuorovaikutuksen.
 
