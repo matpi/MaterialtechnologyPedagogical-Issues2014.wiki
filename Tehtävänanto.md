@@ -4,7 +4,7 @@ Harjoitustyö toteutetaan 2-4 hengen ryhmissä. Pelin teema suunnitellaan ja ide
 
 Pelisuunnittelu on moniulotteinen ja syklinen prosessi. Välineitä suunnittelun ja ideoinnin tueksi kannattaa etsiä kirjallisuudesta ja verkkomateriaaleista. Esimekkinä tällaisesta materiaalista on mm. Pelitutkimuksen vuosikirja: http://www.pelitutkimus.fi/vuosikirja2010/ptvk2010-03.pdf
 
-![Shakki](http://pixabay.com/static/uploads/photo/2012/11/30/16/39/chess-68076__180.jpg)
+![Shakki](http://pixabay.com/static/uploads/photo/2012/11/30/16/39/chess-68076_640.jpg)
 
 [Kuva: Pixabay.com](https://www.google.fi/search?q=games&biw=1280&bih=838&tbm=isch&source=lnms&sa=X&ei=igtSVJTGIaHQygOK2YCIBw&ved=0CAYQ_AUoAQ#q=games&tbm=isch&tbs=sur:fm&facrc=_&imgdii=_&imgrc=PbUUlc044N0FxM%253A%3B74t3vWeGyvY0RM%3Bhttp%253A%252F%252Fpixabay.com%252Fstatic%252Fuploads%252Fphoto%252F2013%252F07%252F13%252F12%252F33%252Fgames-159849_640.png%3Bhttp%253A%252F%252Fpixabay.com%252Fen%252Fgames-olympic-rings-sports-symbol-159849%252F%3B640%3B411)
 
