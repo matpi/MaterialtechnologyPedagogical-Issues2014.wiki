@@ -16,8 +16,8 @@ Käyttöluvan antaja ei voi vetää näitä vapauksia pois niin kauan kun seuraa
 
 **JaaSamoin** — Jos remiksaat, muunnat tai jalostat materiaalia, sinun on levitettävä muutoksesi samalla käyttöluvalla kuin alkuperäinenkin.  
 
-Ei muita rajoituksia — Et voi lisätä lakiehtoja tai teknisiä estoja, jotka estäisivät muita tekemästä mitään, minkä käyttölupa sallii. **Huom! Jotkut wikin kuvista on lisensoitu Free for commercial use / No attribution required käyttöehdolla. Voit tarkistaa asian aina kunkin kuvan alla olevasta linkistä.**
+Ei muita rajoituksia — Et voi lisätä lakiehtoja tai teknisiä estoja, jotka estäisivät muita tekemästä mitään, minkä käyttölupa sallii. **Huom! Jotkut wikin kuvista on lisensoitu Free for commercial use / No attribution required käyttöehdolla.** Voit tarkistaa asian aina kunkin kuvan alla olevasta linkistä.
 
-The main contents of this wiki, such as texts and photos, are released as Creative Commons Attribution - ShareAlike - 3.0. This means you can use them on your own derived works, in part or completely, as long as you also adopt the same licence. **OBS! Some of the pictures in this wiki are released as more open Free for commercial use / No attribution required attribution, so you can check the adress printed below the pictures.**
+The main contents of this wiki, such as texts and photos, are released as Creative Commons Attribution - ShareAlike - 3.0. This means you can use them on your own derived works, in part or completely, as long as you also adopt the same licence. **OBS! Some of the pictures in this wiki are released as more open Free for commercial use / No attribution required attribution,** so you can check the adress printed below the pictures.
 
 
