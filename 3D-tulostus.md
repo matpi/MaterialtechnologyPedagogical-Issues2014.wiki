@@ -10,6 +10,8 @@ _Kolmiulotteinen tulostus tai 3D-tulostus on virtuaalisen mallin tuotteistamista
 
 ![proto](http://pixabay.com/static/uploads/photo/2014/08/14/18/59/the-mechanism-of-418198_640.jpg)
 
+[Kuva: http://pixabay.com/en/the-mechanism-of-differential-418198/](http://pixabay.com/en/the-mechanism-of-differential-418198/)
+
 
 
 
