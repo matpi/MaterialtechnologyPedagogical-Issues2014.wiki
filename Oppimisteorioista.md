@@ -1,0 +1,1 @@
+Oppimisteorioista on moneksi. Hyvä johdatus oppimisteorioiden keskeisiin sisältöihin voisi olla esimerkiksi Eeva Anntilan aihetta käsittelevä materiaali: https://www.teak.fi/general/Uploads_files/Katsausoppimisteorioihin2012.pdf 
