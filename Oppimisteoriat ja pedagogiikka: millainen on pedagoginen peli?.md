@@ -4,4 +4,4 @@ Erilaiset oppimateriaalit tukevat oppimista. Oppimateriaali voi olla kirjallista
 
 ![Nopat](http://christmasstockimages.com/free/ideas_concepts/slides/throwing_dice.jpg)
 
-![Kuva: http://christmasstockimages.com/free/ideas_concepts/slides/throwing_dice.htm](http://christmasstockimages.com/free/ideas_concepts/slides/throwing_dice.htm)
+[Kuva: http://christmasstockimages.com/free/ideas_concepts/slides/throwing_dice.htm](http://christmasstockimages.com/free/ideas_concepts/slides/throwing_dice.htm)
