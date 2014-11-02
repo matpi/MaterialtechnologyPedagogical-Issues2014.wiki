@@ -2,4 +2,4 @@ Millainen on pedagoginen peli? Mitä on pedagogiikka? Näitä asioita pohdittaes
 
 Erilaiset oppimateriaalit tukevat oppimista. Oppimateriaali voi olla kirjallista, kuvallista, audiovisuaalista, kokemuksellisuutta tukevaa, harjoitteita sisältävää, jne... Tutustu pedagogisen pelin suunnittelun tueksi Oulun ammattikorkeakoulun oppimista koskeviin resurssivideoihin. Voit ammentaa niistä ideoita omaan työhösi. http://www.oamk.fi/amok/ammatillinen_opettajankoulutus/opiskelijalle/opetusvideot/?video=9
 
-![Lautapeli-ilta](https://www.flickr.com/photos/lesterpubliclibrary/7450202322/in/photostream/)
+![Peli-ilta](https://www.flickr.com/photos/lesterpubliclibrary/7466337922/in/photostream/)
