@@ -4,7 +4,9 @@ Erilaiset oppimateriaalit tukevat oppimista. Oppimateriaali voi olla kirjallista
 
 ![Peli-ilta](https://c2.staticflickr.com/8/7107/7461047546_ea5e1c8785_h.jpg)
 
-[Kuva: https://www.flickr.com/photos/lesterpubliclibrary/7450202322/in/photostream/lightbox/](https://www.flickr.com/photos/lesterpubliclibrary/7450202322/in/photostream/lightbox/)
+[Kuva: https://c2.staticflickr.com/8/7107/7461047546_ea5e1c8785_h.jpg](https://c2.staticflickr.com/8/7107/7461047546_ea5e1c8785_h.jpg)
+
+
 
 
 
