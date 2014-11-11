@@ -8,4 +8,6 @@ Muut teknologiat: Erilaiset materiaalit tarpeen mukaan
 
 Materiaalin toimittajia: 
 
+3D-tulostus: http://cubify.com/en/CubePro
+
 Pahvi: http://www.pa-hu.fi/fi/tuotteet/materiaalit/kovapahvit/
