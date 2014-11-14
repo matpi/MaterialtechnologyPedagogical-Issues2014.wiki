@@ -4,4 +4,4 @@ Lasertyöstössä leikattavat kappaleet, muodot tai kaiverrukset voi tuoda valmi
 
 Elektroniikkaluokan tietokoneilla on ohjelmaversio CorelDRAW X5. 
 
-![GridProperties](http://farm6.staticflickr.com/5616/15603579279_335b4fc870_b.jpg)
+![GridProperties](http://farm6.staticflickr.com/5605/15169991493_c9260918a2_b.jpg)
