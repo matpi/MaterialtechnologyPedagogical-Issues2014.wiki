@@ -1,4 +1,4 @@
-Lasertyöstössä leikattavat kappaleet, muodot tai kaiverrukset voi tuoda valmiina tiedostoina työstöaseman käyttötietokoneelle. Lasertyöstöaseman ohjelmisto tunnistaa esimerkiksi *.ai (leikattavat muodot) ja *.bmp (kaiverrukset) muotoiset tiedostot. Jos kappaleen, muodon tai kaiverruksen haluaa suunnitella itse, niin esimerkiksi CorelDRAW suunnitteluohjelma soveltuu hyvin tähän tarkoitukseen.
+Lasertyöstössä leikattavat kappaleet, muodot tai kaiverrukset voi tuoda valmiina tiedostoina työstöaseman käyttötietokoneelle. Lasertyöstöaseman käyttöohjelmisto LaserCut 5.3 tunnistaa esimerkiksi *.ai (leikattavat muodot) ja *.bmp (kaiverrukset) muotoiset tiedostot. Jos kappaleen, muodon tai kaiverruksen haluaa suunnitella itse, niin esimerkiksi CorelDRAW suunnitteluohjelma soveltuu hyvin tähän tarkoitukseen.
 
 ![Corel](http://farm8.staticflickr.com/7497/15032408353_7c0629c7c1_b.jpg)
 
@@ -6,4 +6,9 @@ Elektroniikkaluokan tietokoneilla on ohjelmaversio CorelDRAW X5. Aloittaessasi p
 
 ![GridProperties](http://farm6.staticflickr.com/5605/15169991493_c9260918a2_b.jpg)
 
-Tämän jälkeen voit aloittaa piirtämisen. Esimerkiksi työtilan vasemmassa reunassa olevia työkalupainikkeita voi käyttää perusmuotojen piirtämiseen.
+Tämän jälkeen voit aloittaa piirtämisen. Esimerkiksi työtilan vasemmassa reunassa olevia työkalupainikkeita voi käyttää perusmuotojen piirtämiseen. Valmis piirros tallennetaan export toiminnolla ohjelmasta haluttuun tallennuspaikkaan *.ai tyyppiseksi tiedostoksi. Jostain syystä lasertyöstöaseman käyttöohjelmisto LaserCut 5.3 ei tunnista suoraan muistitikulta tätä tiedostoa, vaan se on avattava ensin työstöaseman käyttökoneessa CorelDRAW ohjelmassa ja tallennettava export toiminnolla ohjelmasta käyttökoneelle haluttuun tallennuspaikkaan *.ai tyyppiseksi tiedostoksi. Vasta tämän jälkeen se voidaan avata LaserCut ohjelmassa.
+
+LaserCut ohjelmassa määritellään työstötavat, joita ovat esim. kaiverrus ja leikkaus. Työstöjärjestys suunnitellaan merkkaamalla työstettävät muodot eri väreillä. Sitten syötetään kullekin muodolle haluttu työstötapa sekä työstönopeus ja teho. Leikkauksessa määritellään myös kulmanopeus. Kulmanopeudella on merkitystä erityisesti hitaalla leikkausnopeudella ja suurella teholla leikattaessa kappaleita, joissa kulmia sisältäviä muotoja. 
+
+![LaserCut](http://farm8.staticflickr.com/7552/15611323137_f7ce2c8cc1_b.jpg)
+
