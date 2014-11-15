@@ -10,7 +10,7 @@ Tämän jälkeen voit aloittaa piirtämisen. Esimerkiksi työtilan vasemmassa re
 
 ### Työstötapojen ja arvojen määritteleminen LaserCut 5.3 ohjelmassa
 
-LaserCut ohjelmassa määritellään työstötavat, joita ovat esim. kaiverrus ja leikkaus. Työstöjärjestys suunnitellaan merkkaamalla työstettävät muodot eri väreillä. Sitten syötetään kullekin muodolle haluttu työstötapa sekä työstönopeus ja teho. Leikkauksessa määritellään myös kulmanopeus. Kulmanopeudella on merkitystä erityisesti hitaalla leikkausnopeudella ja suurella teholla leikattaessa kappaleita, joissa kulmia sisältäviä muotoja. 
+LaserCut ohjelmassa määritellään työstötavat, joita ovat esim. kaiverrus ja leikkaus. Työstöjärjestys suunnitellaan merkkaamalla työstettävät muodot eri väreillä. Sitten syötetään kullekin muodolle haluttu työstötapa sekä työstönopeus ja teho. Leikkauksessa määritellään myös kulmanopeus. Kulmanopeudella on merkitystä erityisesti hitaalla leikkausnopeudella ja suurella teholla leikattaessa kappaleita, joissa on kulmia sisältäviä muotoja. 
 
 ![LaserCut](http://farm8.staticflickr.com/7552/15611323137_f7ce2c8cc1_b.jpg)
 
