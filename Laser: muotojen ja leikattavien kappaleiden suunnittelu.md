@@ -22,3 +22,5 @@ Voit käyttää laserkaiverruksen pohjana omia kuviasi tai internetistä löytyv
 
 ![Kuvahaku](http://farm8.staticflickr.com/7515/15194525813_8216b57e05_b.jpg)
 
+Valitse hakuun ehto _vapaasti käyettävissä, jaettavissa ja muokattavissa_ 
+
