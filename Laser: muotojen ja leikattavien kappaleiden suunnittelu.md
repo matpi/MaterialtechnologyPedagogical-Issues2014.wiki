@@ -24,5 +24,5 @@ Voit käyttää laserkaiverruksen pohjana omia kuviasi tai internetistä löytyv
 
 Valitse hakuun ehto _vapaasti käyettävissä, jaettavissa ja muokattavissa._ Tällaä tavoin haun tuloksena saat kuvia, joita saat vapaasti käyttää. Kopioi kuva Corel PHOTO-PAINT X5 -ohjelmaan. Valitse täällä Image --- Convert to Black and White...
 
-![Tigerx](blob:450c2ac1-5fbf-46a1-bd84-9bbc276766b6)
+![Tigerx](http://farm8.staticflickr.com/7471/15194850483_4608d7e7a9_b.jpg)
 
