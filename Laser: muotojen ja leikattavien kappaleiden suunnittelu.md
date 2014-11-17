@@ -14,3 +14,5 @@ LaserCut ohjelmassa määritellään työstötavat, joita ovat esim. kaiverrus j
 
 ![LaserCut](http://farm8.staticflickr.com/7552/15611323137_f7ce2c8cc1_b.jpg)
 
+### Jpg-kuvan muuttaminen mustavalkoiseksi bittikartaksi
+
