@@ -16,3 +16,7 @@ LaserCut ohjelmassa määritellään työstötavat, joita ovat esim. kaiverrus j
 
 ### Jpg-kuvan muuttaminen mustavalkoiseksi bittikartaksi
 
+Voit käyttää laserkaiverruksen pohjana omia kuviasi tai internetistä löytyviä vapaasti levitettävissä ja muokattavissa olevia kuvia. Tällaisia kuvia löydät esim. Googlen avulla tekemällä ensin kuvahaun ja määrittelemällä asetuksista tarkennetun haun: 
+
+![Kuvahaku](http://farm9.staticflickr.com/8554/15628096109_7c27ff49c4_b.jpg)
+
