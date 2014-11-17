@@ -8,6 +8,8 @@ Elektroniikkaluokan tietokoneilla on ohjelmaversio CorelDRAW X5. Aloittaessasi p
 
 Tämän jälkeen voit aloittaa piirtämisen. Esimerkiksi työtilan vasemmassa reunassa olevia työkalupainikkeita voi käyttää perusmuotojen piirtämiseen. Valmis piirros tallennetaan export toiminnolla ohjelmasta haluttuun tallennuspaikkaan *.ai tyyppiseksi tiedostoksi. Jostain syystä lasertyöstöaseman käyttöohjelmisto LaserCut 5.3 ei tunnista suoraan muistitikulta tätä tiedostoa, vaan se on avattava ensin työstöaseman käyttökoneessa CorelDRAW ohjelmassa ja tallennettava export toiminnolla ohjelmasta käyttökoneelle haluttuun tallennuspaikkaan *.ai tyyppiseksi tiedostoksi. Vasta tämän jälkeen se voidaan avata LaserCut ohjelmassa.
 
+dxf-tallennusmuoto voisi toimia suoraan usb-tikku-> lasercut5.3. -Heikki
+
 ### Työstötapojen ja arvojen määritteleminen LaserCut 5.3 ohjelmassa
 
 LaserCut ohjelmassa määritellään työstötavat, joita ovat esim. kaiverrus ja leikkaus. Työstöjärjestys suunnitellaan merkkaamalla työstettävät muodot eri väreillä. Sitten syötetään kullekin muodolle haluttu työstötapa sekä työstönopeus ja teho. Leikkauksessa määritellään myös kulmanopeus. Kulmanopeudella on merkitystä erityisesti hitaalla leikkausnopeudella ja suurella teholla leikattaessa kappaleita, joissa on kulmia sisältäviä muotoja. 
