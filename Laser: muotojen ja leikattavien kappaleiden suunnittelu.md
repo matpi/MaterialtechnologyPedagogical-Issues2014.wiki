@@ -8,7 +8,7 @@ Elektroniikkaluokan tietokoneilla on ohjelmaversio CorelDRAW X5. Aloittaessasi p
 
 Tämän jälkeen voit aloittaa piirtämisen. Esimerkiksi työtilan vasemmassa reunassa olevia työkalupainikkeita voi käyttää perusmuotojen piirtämiseen. Valmis piirros tallennetaan export toiminnolla ohjelmasta haluttuun tallennuspaikkaan *.ai tyyppiseksi tiedostoksi. Jostain syystä lasertyöstöaseman käyttöohjelmisto LaserCut 5.3 ei tunnista suoraan muistitikulta tätä tiedostoa, vaan se on avattava ensin työstöaseman käyttökoneessa CorelDRAW ohjelmassa ja tallennettava export toiminnolla ohjelmasta käyttökoneelle haluttuun tallennuspaikkaan *.ai tyyppiseksi tiedostoksi. Vasta tämän jälkeen se voidaan avata LaserCut ohjelmassa.
 
-dxf-tallennusmuoto voisi toimia suoraan usb-tikku-> lasercut5.3. -Heikki
+dxf-tallennusmuoto voisi toimia suoraan usb-tikku-> laserCut5.3. -Heikki
 
 ### Työstötapojen ja arvojen määritteleminen LaserCut 5.3 ohjelmassa
 
@@ -25,4 +25,10 @@ Voit käyttää laserkaiverruksen pohjana omia kuviasi tai internetistä löytyv
 Valitse hakuun ehto _vapaasti käyettävissä, jaettavissa ja muokattavissa._ Tällaä tavoin haun tuloksena saat kuvia, joita saat vapaasti käyttää. Kopioi kuva Corel PHOTO-PAINT X5 -ohjelmaan. Valitse täällä Image --- Convert to Black and White...
 
 ![Tigerx](http://farm8.staticflickr.com/7471/15194850483_4608d7e7a9_b.jpg)
+
+Muuta kuva haluamaasi bmp -muotoon, rajaa kuva...
+
+![Tigerz](http://farm8.staticflickr.com/7548/15629481130_e242e1ac7b_b.jpg)
+
+Tallenna kuva muistitikulle ja vie se LaserCut ohjelmaan!
 
