@@ -1,3 +1,8 @@
+1
+2
+3
+4
+
 Lasertyöstössä leikattavat kappaleet, muodot tai kaiverrukset voi tuoda valmiina tiedostoina työstöaseman käyttötietokoneelle. Lasertyöstöaseman käyttöohjelmisto LaserCut 5.3 tunnistaa esimerkiksi *.ai (leikattavat muodot) ja *.bmp (kaiverrukset) muotoiset tiedostot. Jos kappaleen, muodon tai kaiverruksen haluaa suunnitella itse, niin esimerkiksi CorelDRAW suunnitteluohjelma soveltuu hyvin tähän tarkoitukseen.
 
 ![Corel](http://farm8.staticflickr.com/7497/15032408353_7c0629c7c1_b.jpg)
