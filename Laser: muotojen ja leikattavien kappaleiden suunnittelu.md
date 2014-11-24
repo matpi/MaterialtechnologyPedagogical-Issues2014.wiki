@@ -30,5 +30,7 @@ Muuta kuva haluamaasi bmp -muotoon, rajaa kuva...
 
 ![Tigerz](http://farm8.staticflickr.com/7548/15629481130_e242e1ac7b_b.jpg)
 
+![Gepardi](https://farm8.staticflickr.com/7462/15840405166_0f4381b9ba_m.jpg)
+
 Tallenna kuva muistitikulle ja vie se LaserCut ohjelmaan!
 
