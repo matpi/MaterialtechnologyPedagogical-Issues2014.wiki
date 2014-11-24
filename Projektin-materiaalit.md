@@ -1,6 +1,5 @@
-### Opiskelijat hankkivat projektissa tarvittavat materiaalit pääasiassa omakustanteisesti.
-
- Koulúelektroniikka antaa 3D tulostusmateriaaleja rajatun määrän projektin käyttöön. Erilaiset materiaaliratkaisut kannattaa tehdä tarpeen ja käyttökohteen mukaan. Materiaaleina voi käyttää: 
+Opiskelijat hankkivat projektissa tarvittavat materiaalit pääasiassa omakustanteisesti.
+Kouluelektroniikka antaa 3D tulostusmateriaaleja rajatun määrän projektin käyttöön. Erilaiset materiaaliratkaisut kannattaa tehdä tarpeen ja käyttökohteen mukaan. Materiaaleina voi käyttää: 
 
 3D tulostus: ABS ja PLA filamentti http://cubify.com/en/CubePro
 
