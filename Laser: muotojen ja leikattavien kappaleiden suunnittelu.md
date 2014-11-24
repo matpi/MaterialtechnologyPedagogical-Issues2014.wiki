@@ -26,8 +26,7 @@ Valitse hakuun ehto _vapaasti käyettävissä, jaettavissa ja muokattavissa._ T�
 
 Muuta kuva haluamaasi bmp -muotoon, rajaa kuva...
 
-![Tigerz](http://farm8.staticflickr.com/7548/15629481130_e242e1ac7b_b.jpg)
-![Gepardi](http://farm9.staticflickr.com/8585/15680399040_64f2e6e14f_b.jpg)
+![Tigerz](http://farm8.staticflickr.com/7548/15629481130_e242e1ac7b_b.jpg)![Gepardi](http://farm9.staticflickr.com/8585/15680399040_64f2e6e14f_b.jpg)
 
 Tallenna kuva muistitikulle ja vie se LaserCut ohjelmaan!
 
