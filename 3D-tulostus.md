@@ -12,6 +12,9 @@ _Kolmiulotteinen tulostus tai 3D-tulostus on virtuaalisen mallin tuotteistamista
 
 [Kuva: http://pixabay.com/en/the-mechanism-of-differential-418198/](http://pixabay.com/en/the-mechanism-of-differential-418198/)
 
+Tässä tulostetaan uudella Cube Pro 3D tulostimella, joka on oppilaitoksemme käytössä. 
+
+![3D](http://farm9.staticflickr.com/8585/15933030585_99e791ac7e_b.jpg)
 
 
 
