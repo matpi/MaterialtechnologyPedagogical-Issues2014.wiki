@@ -20,6 +20,8 @@ Tulostettava tiedosto tuodaan sopivassa formaatissa tulostimen käyttöliittymä
 
 ![Käyttöliittymä](http://farm8.staticflickr.com/7462/15932465122_a0f2487e59_b.jpg)
 
+Ohjelman avulla voidaan skaalata tulostettava kappale haluttuun kokoon. Sen avulla voidaan myös muokata tulostuasetuksia kuten kerrospaksuutta, tulostuksen rakennetta ja tulostusnopeutta.
+
 
 
 
