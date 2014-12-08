@@ -32,7 +32,7 @@ Tulostusasetukset määritellään Build toiminnolla. Sen avulla voidaan myös m
 
 Ohjelman avulla voidaan skaalata tulostettava kappale haluttuun kokoon. Lopuksi tulostettava kappale lähetetään WiFi yhteyttä käyttämällä tulostimelle.
 
-![Ready for Printing](http://farm9.staticflickr.com/8586/15357822203_b08c7fe3c5_b.jpg)
+![Send_to_Printer](http://farm9.staticflickr.com/8614/15790668778_607c231f6d_b.jpg)
 
 
 
