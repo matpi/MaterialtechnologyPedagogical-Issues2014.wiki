@@ -20,6 +20,10 @@ Tulostettava tiedosto tuodaan sopivassa formaatissa tulostimen käyttöliittymä
 
 ![Open model](http://farm8.staticflickr.com/7583/15975199211_e53352b7f3_b.jpg)
 
+Tulostusvärin vaihtaminen tapahtuu Pick Color ikkunassa.
+
+![Pick Color](http://farm8.staticflickr.com/7478/15357642733_cca01a90b2_b.jpg)
+
 ![Käyttöliittymä](http://farm8.staticflickr.com/7462/15932465122_a0f2487e59_b.jpg)
 
 Ohjelman avulla voidaan skaalata tulostettava kappale haluttuun kokoon. Sen avulla voidaan myös muokata tulostuasetuksia kuten kerrospaksuutta, tulostuksen rakennetta ja tulostusnopeutta.
