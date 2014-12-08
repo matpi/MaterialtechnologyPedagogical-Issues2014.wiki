@@ -16,7 +16,9 @@ Tässä tulostetaan uudella Cube Pro 3D tulostimella, joka on oppilaitoksemme k�
 
 ![3D](http://farm9.staticflickr.com/8585/15933030585_99e791ac7e_b.jpg)
 
-Tulostettava tiedosto tuodaan sopivassa formaatissa tulostimen käyttöliittymäohjelmaan. Useimmat tulostimen lukevat .STL tiedostoformaattia. Cube Pro tulostimen käyttöliittymäohjelma näyttää  tältä...
+Tulostettava tiedosto tuodaan sopivassa formaatissa tulostimen käyttöliittymäohjelmaan. Useimmat tulostimen lukevat .STL tiedostoformaattia. Cube Pro tulostimen käyttöliittymäohjelma näyttää  tältä... voit tuoda tiedoston Open Model toiminnolla.
+
+![Open model](http://farm8.staticflickr.com/7583/15975199211_e53352b7f3_b.jpg)
 
 ![Käyttöliittymä](http://farm8.staticflickr.com/7462/15932465122_a0f2487e59_b.jpg)
 
