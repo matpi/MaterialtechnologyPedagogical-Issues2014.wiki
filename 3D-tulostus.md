@@ -24,6 +24,10 @@ Tulostusvärin vaihtaminen tapahtuu Pick Color ikkunassa.
 
 ![Pick Color](http://farm8.staticflickr.com/7478/15357642733_cca01a90b2_b.jpg)
 
+Tulostusasetukset määritellään Build toiminnolla.
+
+![Build Settings](http://farm9.staticflickr.com/8663/15975384571_6b6c0a03c3_b.jpg)
+
 ![Käyttöliittymä](http://farm8.staticflickr.com/7462/15932465122_a0f2487e59_b.jpg)
 
 Ohjelman avulla voidaan skaalata tulostettava kappale haluttuun kokoon. Sen avulla voidaan myös muokata tulostuasetuksia kuten kerrospaksuutta, tulostuksen rakennetta ja tulostusnopeutta.
