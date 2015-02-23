@@ -2,4 +2,6 @@ Ultimaker on kehittänyt avoimeen lähdekoodiin perustuvan 3D tulostustiedostoje
 
 ![Cura_userinterface1](http://farm9.staticflickr.com/8665/16626357601_e9b8a80436_b.jpg)
 
-Yllä olevan kuvan tiedosto on tuotu ohjelman käyttöliittymään sivun vasemman yläreunan työkalurivin File painikkeen Open Model valinnalla. Tällä hetkellä näkyvissä on perustoimintojen lisäksi 
+Yllä olevan kuvan tiedosto on tuotu ohjelman käyttöliittymään sivun vasemman yläreunan työkalurivin File painikkeen Open Model valinnalla. Tällä hetkellä näkyvissä on perussäätöjen tekemiseen tarkoitetun valikon (vasemmalla, Basic) lisäksi skaalaus (Scale) -valikko sekä näkymät (View mode) -valikko.
+
+Perussäädöillä voidaan asettaa 
