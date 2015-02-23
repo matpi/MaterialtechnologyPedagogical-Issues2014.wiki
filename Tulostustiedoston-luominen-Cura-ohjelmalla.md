@@ -5,3 +5,7 @@ Ultimaker on kehittänyt avoimeen lähdekoodiin perustuvan 3D tulostustiedostoje
 Yllä olevan kuvan tiedosto on tuotu ohjelman käyttöliittymään sivun vasemman yläreunan työkalurivin File painikkeen Open Model valinnalla. Tällä hetkellä näkyvissä on perussäätöjen tekemiseen tarkoitetun valikon (vasemmalla, Basic) lisäksi skaalaus (Scale) -valikko sekä näkymät (View mode) -valikko.
 
 Perussäädöillä voidaan asettaa kerrospaksuus (layer height), kerroksen leveys (Shell thickness), täyttöprosentti (Fill density), tulostusnopeus mm/s (Print speed) sekä tukirakenteet (Support).
+
+Skaalaus -toiminnolla saadaan muutettua kappaleen kokoa, mutta sen avulla saadaan kätevästi myös kappaleen alkuperäiset mitat näkyviin.
+
+ 
