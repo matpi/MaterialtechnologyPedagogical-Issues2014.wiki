@@ -8,4 +8,9 @@ Perussäädöillä voidaan asettaa kerrospaksuus (layer height), kerroksen levey
 
 Skaalaus -toiminnolla saadaan muutettua kappaleen kokoa, mutta sen avulla saadaan kätevästi myös kappaleen alkuperäiset mitat näkyviin.
 
+Näkymät -valikon Layers painikkeella saadaan näkyviin kappale tarvittaessa kerros kerrokselta. Advanced ja Expert moodeissa voidaan tehdä tarvittavia lisäsäätöjä:
+
+![Cura_interface2](http://farm9.staticflickr.com/8675/16626512731_ebcb5cecc8_b.jpg)
+
+
  
