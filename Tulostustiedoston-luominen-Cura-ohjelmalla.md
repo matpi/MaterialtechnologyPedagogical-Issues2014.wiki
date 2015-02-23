@@ -1,0 +1,3 @@
+Ultimaker on kehittänyt avoimeen lähdekoodiin perustuvan 3D tulostustiedostojen valmistusohjelman. Tämä Cura -ohjelma muuttaa .stl tiedoston 3D tulostimelle soveltuvaksi. Cura -ohjelmassa on monipuoliset säädöt. Siitä huolimatta ohjelma on kohtuullisen helppokäyttöinen. Curan käyttöliittymä näyttää tältä:
+
+![Cura_userinterface1](http://farm9.staticflickr.com/8665/16626357601_e9b8a80436_b.jpg)
